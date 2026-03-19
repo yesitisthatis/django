@@ -1,0 +1,10 @@
+version: "1.0"
+name: django-ci
+stages:
+  - build
+jobs:
+  build:
+    stage: build
+    image: "ubuntu:latest"
+    script:
+      - "echo Hello World"
